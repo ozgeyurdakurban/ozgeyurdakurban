@@ -2,6 +2,8 @@
   <a href="https://ozgeyurdakurban.github.io"><img src="banner-v4.svg" alt="Hi, I'm Özge. Experimental economics, behavioral economics, game theory, social and economic networks, computational social science. Visit ozgeyurdakurban.github.io" width="100%"></a>
 </p>
 
+<p align="center"><img src="https://komarev.com/ghpvc/?username=ozgeyurdakurban&label=Profile+views&color=b4532a&style=flat" alt="Profile views"></p>
+
  
 I'm a microeconomist interested in how people make choices, and how much of that happens in the company of others. I'm a PhD candidate in economics at Istanbul Technical University (defense expected January 2027) and a research assistant at Yeditepe University, on the academic job market in 2026–27.
 
