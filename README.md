@@ -11,11 +11,23 @@ I'm a microeconomist interested in how people make choices, and how much of that
 - 🧪 **Code behind my experiments and simulations:** see my pinned repositories
 - ✍️ **Writing:** [Medium](https://medium.com/@eoyurdakurban) · 🎧 **Music:** [SoundCloud](https://soundcloud.com/whateverdo) · 🎨 **Generative art:** [generative-art](https://github.com/ozgeyurdakurban/generative-art)
  
+### Researcher
+
+I move between theory and the lab: a model first, then real people, then back to the model with a better question. My latest published article is [Homophily and in-group bias in pension game](https://doi.org/10.1057/s41599-026-06744-9).
+
+<p align="center"><img src="research-path.svg" alt="A timeline of my research from 2017 to my expected PhD defense in January 2027" width="100%"></p>
+
 ### Research, drawn
 
 My doctoral work asks how the place where someone stands in a network shapes what they give. Here are three of the shapes I study, with a gift passing through each.
 
 <p align="center"><img src="networks-gift.svg" alt="Three networks (complete, cycle, star) with gifts travelling along their links" width="100%"></p>
+
+### Lecturer
+
+I teach a hands-on Excel lab for first-year economics students, many of them meeting a dataset for the first time. We spend most of the class at the keyboard, trying things out and going back to see why two answers differ.
+
+<p align="center"><img src="excel-lab.svg" alt="A spreadsheet where changing one value moves the average, with the questions we start with" width="100%"></p>
 
 ### Making patterns
 
