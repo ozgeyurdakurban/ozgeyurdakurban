@@ -25,9 +25,9 @@ My doctoral work asks how the place where someone stands in a network shapes wha
 
 ### Lecturer
 
-I teach a hands-on Excel lab for first-year economics students, many of them meeting a dataset for the first time. We spend most of the class at the keyboard, trying things out and going back to see why two answers differ.
+I teach in ECON 104, a hands-on Excel course for first-year economics students, and I run its lab sessions. The course does not teach commands; it teaches how to turn a messy table into an answer. Students first learn the window and its built-in tools, then the formulas (nested `IF`, `VLOOKUP`, `COUNTIFS`), and finally solve real cases: a loan calculator, an order form that never breaks, price and income elasticities. Every task is a problem ("classify each student as Pass or Fail"), never a command ("use IF"), and every result must be calculated by Excel.
 
-<p align="center"><img src="excel-lab.svg" alt="A spreadsheet where changing one value moves the average, with the questions we start with" width="100%"></p>
+<p align="center"><img src="excel-lab-v2.svg" alt="The ECON 104 pipeline from raw data to chart, with a plate-code lookup wrapped in IFERROR and a nested IF grade ladder" width="100%"></p>
 
 ### Making patterns
 
