@@ -11,6 +11,12 @@ I'm a microeconomist interested in how people make choices, and how much of that
 - 🧪 **Code behind my experiments and simulations:** see my pinned repositories
 - ✍️ **Writing:** [Medium](https://medium.com/@eoyurdakurban) · 🎧 **Music:** [SoundCloud](https://soundcloud.com/whateverdo) · 🎨 **Generative art:** [generative-art](https://github.com/ozgeyurdakurban/generative-art)
  
+### Research, drawn
+
+My doctoral work asks how the place where someone stands in a network shapes what they give. Here are three of the shapes I study, with a gift passing through each.
+
+<p align="center"><img src="networks-gift.svg" alt="Three networks (complete, cycle, star) with gifts travelling along their links" width="100%"></p>
+
 ### Making patterns
 
 I write small programs that weave Anatolian motifs and sound. *GÖÇ / KÖK* follows a fragment of a kilim as it leaves its pattern, travels, and slowly learns the rhythm of a new place. Small ties form, one repetition answers another, and that is how I imagine taking root.
@@ -18,6 +24,12 @@ I write small programs that weave Anatolian motifs and sound. *GÖÇ / KÖK* fol
 <p align="center"><img src="goc-kok-journey.svg" alt="Five stages of GÖÇ / KÖK: root, leaving, migration, reconnecting, new root" width="100%"></p>
 
 The code and the story are open: [generative-art](https://github.com/ozgeyurdakurban/generative-art).
+
+### Listening
+
+The music I make with Sonic Pi lives on [SoundCloud](https://soundcloud.com/whateverdo), and the scores are in [generative-art](https://github.com/ozgeyurdakurban/generative-art/tree/main/projects/sonic-pi). Each piece below moves at its real tempo.
+
+<p align="center"><img src="sound-studies.svg" alt="Five Sonic Pi studies drawn as moving bars at their own tempos" width="100%"></p>
 
 ### A few things about me
 
