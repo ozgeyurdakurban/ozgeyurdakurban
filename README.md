@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="https://ozgeyurdakurban.github.io"><img src="banner.svg" alt="Hi, I'm Özge. A microeconomist working on experimental and behavioral economics, game theory and networks. Visit ozgeyurdakurban.github.io" width="100%"></a>
+  <a href="https://ozgeyurdakurban.github.io"><img src="banner-v3.svg" alt="Hi, I'm Özge. A microeconomist working on experimental and behavioral economics, game theory and networks. Visit ozgeyurdakurban.github.io" width="100%"></a>
 </p>
 
  
@@ -20,4 +20,4 @@ I'm a PhD candidate in economics at Istanbul Technical University (defense expec
 
 **Elsewhere:** [ORCID](https://orcid.org/0000-0002-8866-5431) · [Academia](https://istanbultek.academia.edu/EmineOzgeYurdakurban) · [ResearchGate](https://www.researchgate.net/profile/Emine-Oezge-Yurdakurban) · [LinkedIn](https://www.linkedin.com/in/emineozgeyurdakurban/)
 
-<p align="center"><img src="footer.svg" alt="" width="100%"></p>
+<p align="center"><img src="footer-v3.svg" alt="" width="100%"></p>
