@@ -25,7 +25,7 @@ My doctoral work asks how the place where someone stands in a network shapes wha
 
 ### Lecturer
 
-I teach in ECON 104, a hands-on Excel course for first-year economics students, and I run its lab sessions. The course does not teach commands; it teaches how to turn a messy table into an answer. Students first learn the window and its built-in tools, then the formulas (nested `IF`, `VLOOKUP`, `COUNTIFS`), and finally solve real cases: a loan calculator, an order form that never breaks, price and income elasticities. Every task is a problem ("classify each student as Pass or Fail"), never a command ("use IF"), and every result must be calculated by Excel.
+I teach ECON 104, a hands-on Excel course for first-year economics students. For a semester and a half I ran its lab sessions; this term I teach both the lectures and the labs. The course does not teach commands; it teaches how to turn a messy table into an answer. Students first learn the window and its built-in tools, then the formulas (nested `IF`, `VLOOKUP`, `COUNTIFS`), and finally solve real cases: a loan calculator, an order form that never breaks, price and income elasticities. Every task is a problem ("classify each student as Pass or Fail"), never a command ("use IF"), and every result must be calculated by Excel.
 
 <p align="center"><img src="excel-lab-v2.svg" alt="The ECON 104 pipeline from raw data to chart, with a plate-code lookup wrapped in IFERROR and a nested IF grade ladder" width="100%"></p>
 
